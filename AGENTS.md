@@ -9,8 +9,9 @@
 - 测试框架：`com.unity.test-framework` `1.5.1`（EditMode + PlayMode）
 - 代码格式配置：根目录 `.editorconfig`（强制生效）
 - 架构基线：`Docs/Architecture_v4.0.md`
-- 阶段 1 实现规格：`Docs/Stage1_Movement_Spec.md`
-- 数值、公式、签名、调用顺序一律以上述两份规格文档为准；严禁静默更改公式、擅自调整参数或放宽验收容差。
+- 阶段 1–4 实现规格：`Docs/Stage1_Movement_Spec.md`、`Docs/Stage2_Action_Spec.md`、`Docs/Stage3_Combat_Spec.md`、`Docs/Stage4_RPG_Exploration_Spec.md`
+- 只读审查手册：`Docs/Audit_Protocol.md`（仅在只读审查会话按需加载）
+- 数值、公式、签名、调用顺序一律以上述规格文档为准；严禁静默更改公式、擅自调整参数或放宽验收容差。
 
 ## 2. 执行节奏与反空转规则（禁止无谓验证与磨洋工）
 
@@ -28,7 +29,7 @@
 
 ## 3. 架构与 Unity 不可违背红线
 
-1. **单一逻辑更新入口与 `dt` 传递**：角色关键逻辑脚本中，仅 `Character.cs` 允许定义 `Update()` 和读取 `Time.deltaTime`；其他组件与 Action 严禁定义 `Update()` 或读取 `Time.deltaTime` / `Time.unscaledDeltaTime`。`CameraController` 仅使用 `LateUpdate()`。
+1. **单一逻辑更新入口与 `dt` 传递**：角色关键逻辑脚本中，仅 `Character.cs`（单角色自驱）与 `CharacterSimulationManager.cs`（阶段 3–4 场景调度，与前者注册互斥）允许定义 `Update()` 并采样一次 `Time.deltaTime`；其他组件与 Action 严禁定义 `Update()` / `FixedUpdate()` 或直接读取 `Time.deltaTime` / `Time.unscaledDeltaTime`。`CameraController` 仅使用 `LateUpdate()`。
 2. **唯一物理位移入口**：仅 `CharacterMotorComponent` 内部私有方法 `MoveWorld(Vector3 delta)` 允许调用 `CharacterController.Move`；严禁其他脚本修改角色根节点位置，严禁用 `Rigidbody` 驱动主角移动。
 3. **关闭 Root Motion 与禁用 `SetTrigger`**：角色 `Animator.applyRootMotion` 必须保持 `false`；严禁调用 `Animator.SetTrigger`。
 4. **帧序与复位契约**：
@@ -39,7 +40,7 @@
    - 严禁使用旧版 `UnityEngine.Input`（`GetAxis` / `GetKey` 等）；`PlayerInputComponent` 必须支持测试输入快照注入（注意新版 Input System 默认摇杆死区 `0.125` 大于 `SlowWalkInputThreshold ≈ 0.10`，实机手柄绑定须显式处理死区，避免吞掉 `0.10–0.125` 慢走区间）。
    - 严禁信任 `CharacterController.isGrounded`；探地必须使用 `Physics.SphereCastNonAlloc`（预分配缓冲，零 GC），丢弃 `hit.distance <= 0` 的初始重叠伪命中，再分离筛选最近可支撑面与陡面。
 6. **禁止手改 Unity 序列化资产**：严禁直接手写或修改 `.unity`、`.prefab`、`.controller`、`.asset`、`.meta` 原始 YAML。生成 `MovementConfig.asset`、注册 Layer、拼装 Prefab 或搭建白模测试场景时，一律在 `Assets/Scripts/Editor/` 编写幂等 `[MenuItem]` 工具，通过 Unity Editor API 生成保存。
-7. **严格守住阶段边界**：阶段 1 只实现 `Docs/Stage1_Movement_Spec.md §7.1` 列出的脚本及配套 Editor/Tests；严禁提前编写阶段 2–5 类型（如 `ActionComponent`、`DodgeAction`、`Stamina`、`Targeting`、`Health`、`AIController`），严禁引入 `Singleton<T>`、反射调度、事件总线或 DI 容器。
+7. **严格守住阶段边界**：当前工程覆盖阶段 1–4 规格范围；阶段 4 明确裁剪项（涉水/游泳/溺水、经验/升级/加点、装备耐久修理）及阶段 5 类型（AI/寻路、城镇 NPC、双人背刺/处决、跨场景存档）暂不引入；严禁引入 `Singleton<T>`、反射调度、全局事件总线或 DI 容器。
 8. **热路径零 GC 与生命周期防竞态**：`Tick` 内严禁 `new` 集合/委托、严禁 LINQ、严禁 `GetComponent` / `GetComponentInChildren`；`SphereCastNonAlloc` 复用预分配数组；`Animator` 参数哈希在初始化缓存；`Awake()` 只缓存自身 Unity 引用，依赖 `Owner` 或同角色组件的逻辑放 `OnInitialize()`，跨组件事件放幂等的 `OnBindEvents()` / `OnUnbindEvents()`。
 
 ## 4. 反偷懒硬约束（禁止省略、占位与简化算法）
@@ -77,3 +78,13 @@
 4. **方法粒度与注释**：
    - 单方法原则上不超过 60 行，复杂逻辑按物理/算法子步骤拆成具名私有方法；
    - 禁止复述代码的废话注释，仅在关键公式口径、常量换算或边界兜底原因处写简明中文注释。
+
+## 6. 只读审查模式覆盖规则
+
+当用户首条消息明确声明“进入只读审查模式”时，本节自动生效并覆盖第 2 节中的开发节奏限制（第 2.1、2.2、2.4、2.6 条暂停适用）：
+
+1. **严禁修改文件**：只允许读取文件与执行只读搜索命令；严禁创建、编辑、删除任何文件，严禁擅自顺手修复问题。
+2. **允许深度交叉追踪**：解除“每文件仅读 1 次”与“仅末尾扫 1 次”限制，允许跨文件追完整调用链、字段写点与事件订阅生命周期。
+3. **解除 12 行汇报上限**：禁止以简短总结敷衍，每条发现必须提供 `文件路径:行号`、对应规格条款或逐帧推演过程、触发条件与影响评估。
+4. **对抗性审查立场**：默认假设代码存在隐蔽逻辑偏差、跨阶段回归或状态残留；严禁输出“整体实现良好/未见明显问题”等空泛评价。无违规的检查项需列出已核对的具体函数名与行号作为证据。
+5. **修复与回归测试交由后续独立会话执行**：本模式只产出按 `P0 / P1 / P2 / T-Gap` 分级的问题清单；后续修复或补测时，严禁修改规格预期值或放宽验收容差以迎合现有实现。
