@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ca31ad1d777c9a40ad48520c149a6e2, type: 3}
+  m_Name: straightSwordB1Windup
+  m_EditorClassIdentifier: 
+  _move: 1
+  _useCustomTimeline: 0
+  _customTimeline:
+    _duration: 128887
+    _stateEnd: 128887
+    _window11: 0
+    _window12: 0
+    _first: 16384
+    _last: 25122
+    _optimalDistance: 65536
+    _peak: 1.6
+    _endDistance: 1.52
+    _comboEnd: 0
+    _strike:
+      _moveCompoundingMod: 0
+      _poiseDamageOffset: 0
+      _kickbackMulti: 0.25
+      _parryable: 0
+      _breaksBlock: 0
+      _knockDown: 0
+      _knockUpSpeed: 0
+  _clip: {fileID: 7400000, guid: 2d6be4c2629f18847866902d5ee1f271, type: 2}
+  _normal: {fileID: 11400000, guid: ea270ca8816aa0441a6aa1d3d8aa4f53, type: 2}
+  _charge: {fileID: 11400000, guid: 562d2ebf3233a7f4e8655160ec681e1c, type: 2}
+  _recoveryTimeOffset: 0
+  _powerArmour: 0
+  _overrideStrike: 0
+  _strike:
+    _moveCompoundingMod: 0
+    _poiseDamageOffset: 0
+    _kickbackMulti: 1
+    _parryable: 0
+    _breaksBlock: 0
+    _knockDown: 0
+    _knockUpSpeed: 0
+  _tracks: []

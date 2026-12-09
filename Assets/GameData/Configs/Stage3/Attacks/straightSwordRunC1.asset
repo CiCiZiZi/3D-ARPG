@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ca31ad1d777c9a40ad48520c149a6e2, type: 3}
+  m_Name: straightSwordRunC1
+  m_EditorClassIdentifier: 
+  _move: 12
+  _useCustomTimeline: 0
+  _customTimeline:
+    _duration: 128887
+    _stateEnd: 128887
+    _window11: 0
+    _window12: 0
+    _first: 16384
+    _last: 25122
+    _optimalDistance: 65536
+    _peak: 1.6
+    _endDistance: 1.52
+    _comboEnd: 0
+    _strike:
+      _moveCompoundingMod: 0
+      _poiseDamageOffset: 0
+      _kickbackMulti: 0.25
+      _parryable: 0
+      _breaksBlock: 0
+      _knockDown: 0
+      _knockUpSpeed: 0
+  _clip: {fileID: 7400000, guid: c1c2e5ed38409114ea7cff3c9545d037, type: 2}
+  _normal: {fileID: 0}
+  _charge: {fileID: 0}
+  _recoveryTimeOffset: 0
+  _powerArmour: 0
+  _overrideStrike: 0
+  _strike:
+    _moveCompoundingMod: 0
+    _poiseDamageOffset: 0
+    _kickbackMulti: 1
+    _parryable: 0
+    _breaksBlock: 0
+    _knockDown: 0
+    _knockUpSpeed: 0
+  _tracks:
+  - _subDamageId: 0
+    _usePresetWindow: 1
+    _start: 0
+    _end: 0
+    _useAlternateStrikeData: 0
+    _alternateStrikeData:
+      _moveCompoundingMod: 0
+      _poiseDamageOffset: 0
+      _kickbackMulti: 0
+      _parryable: 0
+      _breaksBlock: 0
+      _knockDown: 0
+      _knockUpSpeed: 0
+    _poseKeys:
+    - _time: 0.73332214
+      _position: {x: 0.13737343, y: 0.83819085, z: 1.4593067}
+      _rotation: {x: -0.18468454, y: 0.06766494, z: -0.053594206, w: 0.97899985}
+    - _time: 0.73333335
+      _position: {x: 0.13721861, y: 0.8384154, z: 1.4594574}
+      _rotation: {x: -0.18468595, y: 0.06781398, z: -0.053653106, w: 0.9789861}
+    - _time: 0.7416667
+      _position: {x: 0.10070981, y: 0.8854906, z: 1.7675524}
+      _rotation: {x: -0.18744029, y: 0.11549434, z: -0.06585173, w: 0.9732372}
+    - _time: 0.75
+      _position: {x: 0.057856947, y: 0.8620349, z: 2.0407658}
+      _rotation: {x: -0.19527721, y: 0.09561684, z: -0.058115277, w: 0.9743444}
+    - _time: 0.7583333
+      _position: {x: 0.05118791, y: 0.87904966, z: 2.0305843}
+      _rotation: {x: -0.19733578, y: 0.09586725, z: -0.057315107, w: 0.97395235}
+    - _time: 0.76666665
+      _position: {x: 0.059924066, y: 0.8769709, z: 2.0018997}
+      _rotation: {x: -0.19930795, y: 0.09576634, z: -0.058224045, w: 0.9735066}
+    - _time: 0.775
+      _position: {x: 0.060380355, y: 0.8824725, z: 1.9510899}
+      _rotation: {x: -0.20087232, y: 0.09544897, z: -0.058316495, w: 0.97321063}
+    - _time: 0.78333336
+      _position: {x: 0.060365446, y: 0.88752437, z: 1.8861494}
+      _rotation: {x: -0.20272593, y: 0.094732404, z: -0.058565423, w: 0.9728813}
+    - _time: 0.7916667
+      _position: {x: 0.058414694, y: 0.8911074, z: 1.817009}
+      _rotation: {x: -0.20437144, y: 0.093557335, z: -0.058762547, w: 0.97263885}
+    - _time: 0.8
+      _position: {x: 0.055158556, y: 0.8928569, z: 1.7542686}
+      _rotation: {x: -0.20541997, y: 0.0920727, z: -0.058800217, w: 0.97255737}
+    - _time: 0.80833334
+      _position: {x: 0.052250393, y: 0.8931766, z: 1.702425}
+      _rotation: {x: -0.20558308, y: 0.0906496, z: -0.05863088, w: 0.9726668}
+    - _time: 0.81666666
+      _position: {x: 0.049987763, y: 0.8907394, z: 1.6574306}
+      _rotation: {x: -0.20466541, y: 0.0898687, z: -0.0582229, w: 0.9729573}
+    - _time: 0.825
+      _position: {x: 0.049941212, y: 0.8858657, z: 1.6182642}
+      _rotation: {x: -0.20290342, y: 0.09021681, z: -0.058411807, w: 0.9732827}
+    - _time: 0.83332825
+      _position: {x: 0.052315447, y: 0.8817863, z: 1.5830755}
+      _rotation: {x: -0.20126817, y: 0.091472805, z: -0.059572756, w: 0.97343457}

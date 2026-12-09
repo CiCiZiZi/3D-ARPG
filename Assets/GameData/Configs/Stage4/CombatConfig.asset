@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebbf18ab3f47b22409b491c72d803506, type: 3}
+  m_Name: CombatConfig
+  m_EditorClassIdentifier: 
+  _baseBlockCost: 5
+  _baseShieldResistance: 0.2
+  _armorResistanceCurve:
+  - {x: 0, y: 0}
+  - {x: 50, y: 0.2}
+  - {x: 200, y: 0.5}
+  - {x: 400, y: 0.7}
+  _attackRecoveryFreeze: 0.5
+  _parryMode: 0
+  _proceduralParryWindow: {x: 0.1, y: 0.3}
+  _id13ParryWindow: {x: 0.083, y: 0.25}
+  _parryFullAngle: 120
+  _offhandHoldThreshold: 0.2
+  _parryStartupCost: 15
+  _parryCooldown: 0.1
+  _baseFocusReward: 50
+  _parryBonusStagger: 25
+  _failedParryDuration: 0.6400299
+  _maxRTTM: 20
+  _rTTMScale: 1
+  _runMaxRTTM: 2
+  _runRTTMScale: 0.3
+  _baseTurnSpeed: 360
+  _turnWindowLength: 0.5
+  _turnEndLead: 0.02
+  _windupTurnLimit: 0.2
+  _lightHitstop: 0.04
+  _heavyHitstop: 0.08
+  _blockHitstop: 0.06
+  _parryHitstop: 0.1
+  _baseKickDistance: 0.6
+  _kickDuration: 0.2
+  _blockingEntityKickbackScale: 0.85
+  _recoilDistance: 0.3
+  _parriedDistance: 0.6
+  _separationRadius: 0.4
+  _maxSeparationSpeed: 1.2
+  _passInvincibleDodges: 1
+  _passCorpses: 1
+  _staticMask:
+    serializedVersion: 2
+    m_Bits: 8960
+  _maxCharacters: 8
+  _maxHurtboxesPerCharacter: 8
+  _maxTracks: 2
+  _queryCapacity: 128
+  _hitKeyCapacity: 128
+  _queueCapacity: 512
+  _flushLimit: 2048
+  _hudVisibleDistance: 15

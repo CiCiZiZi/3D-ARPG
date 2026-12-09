@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f836febb448f66844a069953d1dfcc29, type: 3}
+  m_Name: DummyFlammableStats
+  m_EditorClassIdentifier: 
+  _baseStats:
+  - _type: 6
+    _flat: 50
+    _additive: 0
+    _compoundingDelta: 0
+  - _type: 8
+    _flat: 35
+    _additive: 0
+    _compoundingDelta: 0
+  - _type: 13
+    _flat: 10
+    _additive: 0
+    _compoundingDelta: 0
+  - _type: 14
+    _flat: 100
+    _additive: 0
+    _compoundingDelta: 0
+  - _type: 20
+    _flat: 170
+    _additive: 0
+    _compoundingDelta: 0
+  - _type: 59
+    _flat: 0
+    _additive: 0
+    _compoundingDelta: 0
+  - _type: 46
+    _flat: 0
+    _additive: 0.25
+    _compoundingDelta: 0
+  _expectedHealth: 100
+  _expectedDamage: 14
+  _isBoss: 0

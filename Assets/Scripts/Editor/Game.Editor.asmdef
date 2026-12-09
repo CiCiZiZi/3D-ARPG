@@ -1,0 +1,13 @@
+{
+    "name": "Game.Editor",
+    "rootNamespace": "Game.Editor",
+    "references": [
+        "UnityEngine.UI",
+        "Unity.InputSystem",
+        "Game.Runtime",
+        "Unity.RenderPipelines.Universal.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ]
+}

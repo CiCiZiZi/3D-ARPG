@@ -1,0 +1,373 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ca31ad1d777c9a40ad48520c149a6e2, type: 3}
+  m_Name: greatswordComboC3Windup
+  m_EditorClassIdentifier: 
+  _move: 19
+  _useCustomTimeline: 1
+  _customTimeline:
+    _duration: 66628
+    _stateEnd: 66628
+    _window11: 15291
+    _window12: 43690
+    _first: -1
+    _last: -1
+    _optimalDistance: 16384
+    _peak: 0
+    _endDistance: 0
+    _comboEnd: 0
+    _strike:
+      _moveCompoundingMod: 0
+      _poiseDamageOffset: 0
+      _kickbackMulti: 1
+      _parryable: 0
+      _breaksBlock: 0
+      _knockDown: 0
+      _knockUpSpeed: 0
+  _clip: {fileID: 7400000, guid: b64beb924a2af4b48b6ab260ef655607, type: 2}
+  _normal: {fileID: 11400000, guid: 7179fab14a679184f99637186d4363a1, type: 2}
+  _charge: {fileID: 11400000, guid: d790c78efe766ba459869fb17caf6783, type: 2}
+  _recoveryTimeOffset: 0
+  _powerArmour: 0
+  _logicalActiveStart: 0
+  _logicalRecoveryStart: 0
+  _chargedDelivery: 0
+  _exactTimeline: {x: 0, y: 0, z: 0}
+  _authoredWindows:
+  - _id: 12
+    _mask: -1
+    _start: 0.6666565
+    _end: 1
+  - _id: 11
+    _mask: -1
+    _start: 0.23332214
+    _end: 1
+  - _id: 10
+    _mask: -1
+    _start: 0
+    _end: 1
+  _logicRoot:
+  - _time: 0
+    _x: 0
+    _y: 0
+    _z: 0
+    _yaw: 0
+  - _time: 1092
+    _x: 0
+    _y: 0
+    _z: -127
+    _yaw: 0
+  - _time: 2184
+    _x: 0
+    _y: 0
+    _z: -254
+    _yaw: 0
+  - _time: 3276
+    _x: 0
+    _y: 0
+    _z: -382
+    _yaw: 0
+  - _time: 4368
+    _x: 0
+    _y: 0
+    _z: -509
+    _yaw: 0
+  - _time: 5460
+    _x: 0
+    _y: 0
+    _z: -636
+    _yaw: 0
+  - _time: 6552
+    _x: 0
+    _y: 0
+    _z: -763
+    _yaw: 0
+  - _time: 7644
+    _x: 0
+    _y: 0
+    _z: -890
+    _yaw: 0
+  - _time: 8736
+    _x: 0
+    _y: 0
+    _z: -1018
+    _yaw: 0
+  - _time: 9828
+    _x: 0
+    _y: 0
+    _z: -1145
+    _yaw: 0
+  - _time: 10920
+    _x: 0
+    _y: 0
+    _z: -1272
+    _yaw: 0
+  - _time: 12012
+    _x: 0
+    _y: 0
+    _z: -1399
+    _yaw: 0
+  - _time: 13104
+    _x: 0
+    _y: 0
+    _z: -1526
+    _yaw: 0
+  - _time: 14196
+    _x: 0
+    _y: 0
+    _z: -1654
+    _yaw: 0
+  - _time: 15288
+    _x: 0
+    _y: 0
+    _z: -1781
+    _yaw: 0
+  - _time: 16380
+    _x: 0
+    _y: 0
+    _z: -1908
+    _yaw: 0
+  - _time: 17472
+    _x: 0
+    _y: 0
+    _z: -2035
+    _yaw: 0
+  - _time: 18564
+    _x: 0
+    _y: 0
+    _z: -2162
+    _yaw: 0
+  - _time: 19656
+    _x: 0
+    _y: 0
+    _z: -2290
+    _yaw: 0
+  - _time: 20748
+    _x: 0
+    _y: 0
+    _z: -2417
+    _yaw: 0
+  - _time: 21840
+    _x: 0
+    _y: 0
+    _z: -2544
+    _yaw: 0
+  - _time: 22932
+    _x: 0
+    _y: 0
+    _z: -2671
+    _yaw: 0
+  - _time: 24024
+    _x: 0
+    _y: 0
+    _z: -2798
+    _yaw: 0
+  - _time: 25116
+    _x: 0
+    _y: 0
+    _z: -2926
+    _yaw: 0
+  - _time: 26208
+    _x: 0
+    _y: 0
+    _z: -3053
+    _yaw: 0
+  - _time: 27300
+    _x: 0
+    _y: 0
+    _z: -3180
+    _yaw: 0
+  - _time: 28392
+    _x: 0
+    _y: 0
+    _z: -3307
+    _yaw: 0
+  - _time: 29484
+    _x: 0
+    _y: 0
+    _z: -3434
+    _yaw: 0
+  - _time: 30576
+    _x: 0
+    _y: 0
+    _z: -3562
+    _yaw: 0
+  - _time: 31668
+    _x: 0
+    _y: 0
+    _z: -3689
+    _yaw: 0
+  - _time: 32760
+    _x: 0
+    _y: 0
+    _z: -3816
+    _yaw: 0
+  - _time: 33852
+    _x: 0
+    _y: 0
+    _z: -3835
+    _yaw: 0
+  - _time: 34944
+    _x: 0
+    _y: 0
+    _z: -3854
+    _yaw: 0
+  - _time: 36036
+    _x: 0
+    _y: 0
+    _z: -3873
+    _yaw: 0
+  - _time: 37128
+    _x: 0
+    _y: 0
+    _z: -3891
+    _yaw: 0
+  - _time: 38220
+    _x: 0
+    _y: 0
+    _z: -3910
+    _yaw: 0
+  - _time: 39312
+    _x: 0
+    _y: 0
+    _z: -3929
+    _yaw: 0
+  - _time: 40404
+    _x: 0
+    _y: 0
+    _z: -3948
+    _yaw: 0
+  - _time: 41496
+    _x: 0
+    _y: 0
+    _z: -3967
+    _yaw: 0
+  - _time: 42588
+    _x: 0
+    _y: 0
+    _z: -3986
+    _yaw: 0
+  - _time: 43680
+    _x: 0
+    _y: 0
+    _z: -4004
+    _yaw: 0
+  - _time: 44772
+    _x: 0
+    _y: 0
+    _z: -4023
+    _yaw: 0
+  - _time: 45864
+    _x: 0
+    _y: 0
+    _z: -4042
+    _yaw: 0
+  - _time: 46956
+    _x: 0
+    _y: 0
+    _z: -4061
+    _yaw: 0
+  - _time: 48048
+    _x: 0
+    _y: 0
+    _z: -4080
+    _yaw: 0
+  - _time: 49140
+    _x: 0
+    _y: 0
+    _z: -4099
+    _yaw: 0
+  - _time: 50232
+    _x: 0
+    _y: 0
+    _z: -4117
+    _yaw: 0
+  - _time: 51324
+    _x: 0
+    _y: 0
+    _z: -4136
+    _yaw: 0
+  - _time: 52416
+    _x: 0
+    _y: 0
+    _z: -4155
+    _yaw: 0
+  - _time: 53508
+    _x: 0
+    _y: 0
+    _z: -4174
+    _yaw: 0
+  - _time: 54600
+    _x: 0
+    _y: 0
+    _z: -4193
+    _yaw: 0
+  - _time: 55692
+    _x: 0
+    _y: 0
+    _z: -4212
+    _yaw: 0
+  - _time: 56784
+    _x: 0
+    _y: 0
+    _z: -4230
+    _yaw: 0
+  - _time: 57876
+    _x: 0
+    _y: 0
+    _z: -4249
+    _yaw: 0
+  - _time: 58968
+    _x: 0
+    _y: 0
+    _z: -4268
+    _yaw: 0
+  - _time: 60060
+    _x: 0
+    _y: 0
+    _z: -4287
+    _yaw: 0
+  - _time: 61152
+    _x: 0
+    _y: 0
+    _z: -4306
+    _yaw: 0
+  - _time: 62244
+    _x: 0
+    _y: 0
+    _z: -4325
+    _yaw: 0
+  - _time: 63336
+    _x: 0
+    _y: 0
+    _z: -4343
+    _yaw: 0
+  - _time: 64428
+    _x: 0
+    _y: 0
+    _z: -4362
+    _yaw: 0
+  - _time: 65520
+    _x: 0
+    _y: 0
+    _z: -4381
+    _yaw: 0
+  _overrideStrike: 0
+  _strike:
+    _moveCompoundingMod: 0
+    _poiseDamageOffset: 0
+    _kickbackMulti: 1
+    _parryable: 0
+    _breaksBlock: 0
+    _knockDown: 0
+    _knockUpSpeed: 0
+  _tracks: []

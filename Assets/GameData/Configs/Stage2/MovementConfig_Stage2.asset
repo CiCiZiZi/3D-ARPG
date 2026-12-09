@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60b722291bdcb304a8926f342f746522, type: 3}
+  m_Name: MovementConfig_Stage2
+  m_EditorClassIdentifier: 
+  _slowWalkSpeed: 2
+  _walkSpeed: 2.5
+  _runSpeed: 6
+  _stealthSpeedMultiplier: 0.69999695
+  _movementSpeedScale: 1
+  _characterScale: 1
+  _slowWalkInputThreshold: 0.099990845
+  _walkRunInputThreshold: 0.6499634
+  _acceleration: 80
+  _deceleration: 40
+  _airDeceleration: 40
+  _airDecelerationKeys:
+  - {x: 100, y: 1}
+  - {x: 318.31546, y: 3.3233185}
+  - {x: 577.4346, y: 8.923477}
+  - {x: 816.88214, y: 18.936905}
+  - {x: 997.5159, y: 40.541183}
+  _use2DAcceleration: 0
+  _useInputAveraging: 1
+  _useDirectionSmoothing: 0
+  _directionSmoothTime: 0.25
+  _directionSmoothMaxRadSpeed: 180
+  _rotationChangeSpeed: 720
+  _heroTurnAngle: 120
+  _sourceMaxPlanarSpeed: 0
+  _minimalIdleTurnAngle: 10
+  _genericTurns: []
+  _gravity: 34
+  _maxFallingSpeed: 25
+  _startFallingMinHeight: 0.5
+  _sourceMinUngroundedFrames: 2
+  _fallDamageStartHeight: 7.5
+  _fallKillHeight: 10
+  _fallDamageMultiplier: 0.5
+  _radius: 0.3999939
+  _height: 1.8699951
+  _controllerRadiusOverride: 0
+  _footAtRoot: 1
+  _skinWidth: 0.07998657
+  _groundDetectionSkinWidth: 0.099990845
+  _edgeProbeRadius: 0.1499939
+  _minMovementSnap: 0.049987793
+  _controllerSlopeCos: 0.5
+  _controllerWallCos: 0.5
+  _movementSlopeCos: 0.59999084
+  _movementWallCos: 0.5
+  _flattenWallCollisions: 0
+  _ungroundedGraceSeconds: 0.1
+  _referenceHz: 60
+  _groundMask:
+    serializedVersion: 2
+    m_Bits: 768
+  _solidMask:
+    serializedVersion: 2
+    m_Bits: 768
+  _useSlopePostprocess: 0
+  _blendSpeedParameter: 0
+  _compensateEntityScale: 0
+  _enableDirectionalParameters: 1
+  _blendSpeedParameterSpeed: 2
+  _maxLeanVelocityAngleChangeSpeed: 180
+  _speedSmoothTime: 0.2
+  _leanSmoothTime: 0.15
+  _angleSmoothTime: 0.1

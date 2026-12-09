@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 940eed3ce26cd84489d2ba5cdfa0c1ba, type: 3}
+  m_Name: WoodenShield
+  m_EditorClassIdentifier: 
+  _shieldType: 31
+  _shieldView: {fileID: 1485054935584592675, guid: 7d40fa0518c5f0646a1913cb657c4ea6, type: 3}
+  _socketName: LeftHandShieldSocket
+  _blockHitClip: {fileID: 7400000, guid: 411a94290809ad44bbddf138009d593d, type: 2}
+  _brokenBlockClip: {fileID: 7400000, guid: a7fd7d24afed1df44acdf36555e0e826, type: 2}
+  _attemptClip: {fileID: 7400000, guid: 300a1573dbdf9e442b312a8e26faccb9, type: 2}
+  _successClip: {fileID: 7400000, guid: 24535450e1e99734baa987d4243f120c, type: 2}
+  _useCustomProfile: 0
+  _customProfile:
+    _blockingItemSize: 1
+    _blockFullAngle: 100
+    _warmupDuration: 0
+    _releaseDuration: 0
+    _allowMoving: 1
+    _allowRunning: 1
+    _rotationSpeedMultiplier: 1
+    _staminaRecoveryMultiplier: 0.9
+    _baseShieldArmor: 40
+    _poiseDamageOnBlock: 1
+    _shieldBlockStaminaMultiplier: 1
+    _noKickbackReactionDuration: 0.533325
+    _brokenBlockDuration: 0.933319
+    _reactions:
+    - 0.186661
+    - 0.245605
+    - 0.333328
+    - 0.388885
+    - 0.46666
+    _attemptWindows:
+    - _id: 13
+      _mask: -1
+      _start: 0.08294678
+      _end: 0.25
+    - _id: 10
+      _mask: -1
+      _start: 0.33332825
+      _end: 0.83332825
+    - _id: 4
+      _mask: -1
+      _start: 0.36665344
+      _end: 0.83332825
+    - _id: 2
+      _mask: -1
+      _start: 0.4166565
+      _end: 0.83332825
+    - _id: 4
+      _mask: 48
+      _start: 0.4166565
+      _end: 0.83332825
+    - _id: 4
+      _mask: -1
+      _start: 0.4166565
+      _end: 0.83332825
+    _successWindows:
+    - _id: 10
+      _mask: -1
+      _start: 0.84999084
+      _end: 1.4333191
+    - _id: 2
+      _mask: -1
+      _start: 1.0833282
+      _end: 1.4333191
+    - _id: 4
+      _mask: 2
+      _start: 1.0833282
+      _end: 1.4333191
+    - _id: 4
+      _mask: 48
+      _start: 1.2499847
+      _end: 1.4333191
+    - _id: 4
+      _mask: -1
+      _start: 1.2499847
+      _end: 1.4333191
+    _attemptDuration: 0.83332825
+    _successEnd: 1.4333191

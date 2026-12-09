@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2ea3b910c97f5f439b60bda69844218, type: 3}
+  m_Name: return
+  m_EditorClassIdentifier: 
+  _kind: 4
+  _requiredWeapon: 0
+  _focusCost: 0
+  _duration: 4.831375
+  _anchor: 2.449997
+  _activeStart: 0
+  _recoveryStart: 0
+  _dodgeCancelStart: 4.831375
+  _actionCancelStart: 4.831375
+  _attack: {fileID: 0}
+  _school: 0
+  _moveCompoundingMod: 0
+  _poiseDamageOffset: 0
+  _kickbackMulti: 0
+  _knockdown: 0
+  _powerArmour: 0
+  _originalWindows:
+  - _id: 4
+    _mask: -1
+    _start: 4.033325
+    _end: 5.4166565
+  - _id: 43
+    _mask: -1
+    _start: 2.449997
+    _end: 2.899994
+  - _id: 42
+    _mask: -1
+    _start: 2.4478912
+    _end: 2.9304504

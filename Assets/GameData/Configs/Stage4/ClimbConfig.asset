@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca1ff5bfcfe72564199bb5d93d42e3f5, type: 3}
+  m_Name: ClimbConfig
+  m_EditorClassIdentifier: 
+  _edgeClips:
+  - {fileID: 7400000, guid: 2fa43c69617b9ea4f9f8707200f15c23, type: 2}
+  - {fileID: 7400000, guid: bc520afc575201149a106e7cf20c735b, type: 2}
+  - {fileID: 7400000, guid: d10b14504d7136c46a05db3fe41623e2, type: 2}
+  - {fileID: 7400000, guid: e5830ea60ffca304d8aeefc47dbcf238, type: 2}
+  _climbRootMotionCurve:
+    _period: 0.6666667
+    _keys:
+    - {x: 0, y: 0}
+    - {x: 0.18, y: 0.035}
+    - {x: 0.5, y: 0.28}
+    - {x: 0.68, y: 0.315}
+    - {x: 1, y: 0.56}
+  _climbFastRootMotionCurve:
+    _period: 0.6666667
+    _keys:
+    - {x: 0, y: 0}
+    - {x: 0.12, y: 0.1}
+    - {x: 0.5, y: 0.28}
+    - {x: 0.62, y: 0.38}
+    - {x: 1, y: 0.56}
+  _climbDownSlowRootMotionCurve:
+    _period: 0.8333333
+    _keys:
+    - {x: 0, y: 0}
+    - {x: 0.3, y: 0.21}
+    - {x: 0.5, y: 0.28}
+    - {x: 0.8, y: 0.49}
+    - {x: 1, y: 0.56}

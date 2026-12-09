@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3dd045a34335f440b7f4def0133c7fb, type: 3}
+  m_Name: simpleTorch
+  m_EditorClassIdentifier: 
+  _id: 6
+  _kind: 0
+  _weight: 5
+  _maxItemsInStack: 99
+  _handType: 4
+  _weaponClass: 26
+  _weaponType: 0
+  _quiverType: 0
+  _weapon: {fileID: 11400000, guid: eea76796063717140ad1f06b1547d431, type: 2}
+  _shield: {fileID: 0}
+  _holdProfile: {fileID: 11400000, guid: 50a26f3d90a4e194b8b243ae8e5289ac, type: 2}
+  _glow: 1
+  _torchRaiseDuration: 0.766667
+  _collectionTool: -1
+  _view: {fileID: 6020498431088335725, guid: eaa62dd5f46c3e349afa8961c34aceee, type: 3}
+  _icon: {fileID: 21300000, guid: 6699cdf8fb2fc1c48a94890cb0f15581, type: 3}
+  _use:
+    _duration: 0
+    _anchor: 0
+    _movementMultiplier: 0
+    _recoveryMultiplier: 0
+    _directHeal: 0
+    _allowMovement: 0
+    _modifier: {fileID: 0}
+    _projectile: 0
+  _bow:
+    _windup: 0
+    _resolve: 0
+    _chargedResolve: 0
+    _release: 0
+    _chargedRelease: 0
+    _quickDuration: 0
+    _quickRelease: 0
+    _followDuration: 0
+    _followRelease: 0
+    _targetSmoothTime: 0
+    _smoothTime: 0
+    _maxYawSpeed: 0
+    _chargeSpeed: 0
+    _projectile: 0
+  _modifiers: []
+  _conversion: 0

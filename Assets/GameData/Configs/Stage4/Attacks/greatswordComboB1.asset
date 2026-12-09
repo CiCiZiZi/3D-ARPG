@@ -1,0 +1,961 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ca31ad1d777c9a40ad48520c149a6e2, type: 3}
+  m_Name: greatswordComboB1
+  m_EditorClassIdentifier: 
+  _move: 40
+  _useCustomTimeline: 1
+  _customTimeline:
+    _duration: 176947
+    _stateEnd: 176947
+    _window11: 0
+    _window12: 0
+    _first: 13107
+    _last: 20753
+    _optimalDistance: 16384
+    _peak: 0
+    _endDistance: 0
+    _comboEnd: 0
+    _strike:
+      _moveCompoundingMod: 0
+      _poiseDamageOffset: 0
+      _kickbackMulti: 1
+      _parryable: 0
+      _breaksBlock: 0
+      _knockDown: 0
+      _knockUpSpeed: 0
+  _clip: {fileID: 7400000, guid: 4d5b5d2f4bb9d9f48bca0eb139a89fcc, type: 2}
+  _normal: {fileID: 0}
+  _charge: {fileID: 0}
+  _recoveryTimeOffset: 0
+  _powerArmour: 0
+  _logicalActiveStart: 13107
+  _logicalRecoveryStart: 20753
+  _chargedDelivery: 0
+  _exactTimeline: {x: 0, y: 0, z: 0}
+  _authoredWindows:
+  - _id: 2
+    _mask: -1
+    _start: 1
+    _end: 2.699997
+  - _id: 6
+    _mask: -1
+    _start: 0.6666565
+    _end: 0.75
+  - _id: 4
+    _mask: 96
+    _start: 0.98332214
+    _end: 2.699997
+  - _id: 4
+    _mask: -1
+    _start: 0.98332214
+    _end: 2.699997
+  - _id: 4
+    _mask: 48
+    _start: 0.98332214
+    _end: 2.699997
+  - _id: 4
+    _mask: 8
+    _start: 0.31666565
+    _end: 2.699997
+  - _id: 10
+    _mask: -1
+    _start: 0.18331909
+    _end: 2.699997
+  _logicRoot:
+  - _time: 0
+    _x: 0
+    _y: 0
+    _z: 0
+    _yaw: 0
+  - _time: 1092
+    _x: 0
+    _y: 0
+    _z: 777
+    _yaw: 0
+  - _time: 2184
+    _x: 0
+    _y: 0
+    _z: 1553
+    _yaw: 0
+  - _time: 3276
+    _x: 0
+    _y: 0
+    _z: 2330
+    _yaw: 0
+  - _time: 4368
+    _x: 0
+    _y: 0
+    _z: 3107
+    _yaw: 0
+  - _time: 5460
+    _x: 0
+    _y: 0
+    _z: 3883
+    _yaw: 0
+  - _time: 6552
+    _x: 0
+    _y: 0
+    _z: 4660
+    _yaw: 0
+  - _time: 7644
+    _x: 0
+    _y: 0
+    _z: 5437
+    _yaw: 0
+  - _time: 8736
+    _x: 0
+    _y: 0
+    _z: 6213
+    _yaw: 0
+  - _time: 9828
+    _x: 0
+    _y: 0
+    _z: 6990
+    _yaw: 0
+  - _time: 10920
+    _x: 0
+    _y: 0
+    _z: 7767
+    _yaw: 0
+  - _time: 12012
+    _x: 0
+    _y: 0
+    _z: 8543
+    _yaw: 0
+  - _time: 13104
+    _x: 0
+    _y: 0
+    _z: 9320
+    _yaw: 0
+  - _time: 14196
+    _x: 0
+    _y: 0
+    _z: 10097
+    _yaw: 0
+  - _time: 15288
+    _x: 0
+    _y: 0
+    _z: 10874
+    _yaw: 0
+  - _time: 16380
+    _x: 0
+    _y: 0
+    _z: 11650
+    _yaw: 0
+  - _time: 17472
+    _x: 0
+    _y: 0
+    _z: 12427
+    _yaw: 0
+  - _time: 18564
+    _x: 0
+    _y: 0
+    _z: 13204
+    _yaw: 0
+  - _time: 19656
+    _x: 0
+    _y: 0
+    _z: 13980
+    _yaw: 0
+  - _time: 20748
+    _x: 0
+    _y: 0
+    _z: 14757
+    _yaw: 0
+  - _time: 21840
+    _x: 0
+    _y: 0
+    _z: 15534
+    _yaw: 0
+  - _time: 22932
+    _x: 0
+    _y: 0
+    _z: 16310
+    _yaw: 0
+  - _time: 24024
+    _x: 0
+    _y: 0
+    _z: 17087
+    _yaw: 0
+  - _time: 25116
+    _x: 0
+    _y: 0
+    _z: 17864
+    _yaw: 0
+  - _time: 26208
+    _x: 0
+    _y: 0
+    _z: 18640
+    _yaw: 0
+  - _time: 27300
+    _x: 0
+    _y: 0
+    _z: 19417
+    _yaw: 0
+  - _time: 28392
+    _x: 0
+    _y: 0
+    _z: 20194
+    _yaw: 0
+  - _time: 29484
+    _x: 0
+    _y: 0
+    _z: 20970
+    _yaw: 0
+  - _time: 30576
+    _x: 0
+    _y: 0
+    _z: 21747
+    _yaw: 0
+  - _time: 31668
+    _x: 0
+    _y: 0
+    _z: 22524
+    _yaw: 0
+  - _time: 32760
+    _x: 0
+    _y: 0
+    _z: 23300
+    _yaw: 0
+  - _time: 33852
+    _x: 0
+    _y: 0
+    _z: 24077
+    _yaw: 0
+  - _time: 34944
+    _x: 0
+    _y: 0
+    _z: 24854
+    _yaw: 0
+  - _time: 36036
+    _x: 0
+    _y: 0
+    _z: 25630
+    _yaw: 0
+  - _time: 37128
+    _x: 0
+    _y: 0
+    _z: 26407
+    _yaw: 0
+  - _time: 38220
+    _x: 0
+    _y: 0
+    _z: 27184
+    _yaw: 0
+  - _time: 39312
+    _x: 0
+    _y: 0
+    _z: 27960
+    _yaw: 0
+  - _time: 40404
+    _x: 0
+    _y: 0
+    _z: 28737
+    _yaw: 0
+  - _time: 41496
+    _x: 0
+    _y: 0
+    _z: 29514
+    _yaw: 0
+  - _time: 42588
+    _x: 0
+    _y: 0
+    _z: 30290
+    _yaw: 0
+  - _time: 43680
+    _x: 0
+    _y: 0
+    _z: 31067
+    _yaw: 0
+  - _time: 44772
+    _x: 0
+    _y: 0
+    _z: 31844
+    _yaw: 0
+  - _time: 45864
+    _x: 0
+    _y: 0
+    _z: 32621
+    _yaw: 0
+  - _time: 46956
+    _x: 0
+    _y: 0
+    _z: 33397
+    _yaw: 0
+  - _time: 48048
+    _x: 0
+    _y: 0
+    _z: 34174
+    _yaw: 0
+  - _time: 49140
+    _x: 0
+    _y: 0
+    _z: 34951
+    _yaw: 0
+  - _time: 50232
+    _x: 0
+    _y: 0
+    _z: 35727
+    _yaw: 0
+  - _time: 51324
+    _x: 0
+    _y: 0
+    _z: 36504
+    _yaw: 0
+  - _time: 52416
+    _x: 0
+    _y: 0
+    _z: 37281
+    _yaw: 0
+  - _time: 53508
+    _x: 0
+    _y: 0
+    _z: 38057
+    _yaw: 0
+  - _time: 54600
+    _x: 0
+    _y: 0
+    _z: 38834
+    _yaw: 0
+  - _time: 55692
+    _x: 0
+    _y: 0
+    _z: 39611
+    _yaw: 0
+  - _time: 56784
+    _x: 0
+    _y: 0
+    _z: 40387
+    _yaw: 0
+  - _time: 57876
+    _x: 0
+    _y: 0
+    _z: 41164
+    _yaw: 0
+  - _time: 58968
+    _x: 0
+    _y: 0
+    _z: 41941
+    _yaw: 0
+  - _time: 60060
+    _x: 0
+    _y: 0
+    _z: 42717
+    _yaw: 0
+  - _time: 61152
+    _x: 0
+    _y: 0
+    _z: 43494
+    _yaw: 0
+  - _time: 62244
+    _x: 0
+    _y: 0
+    _z: 44271
+    _yaw: 0
+  - _time: 63336
+    _x: 0
+    _y: 0
+    _z: 45047
+    _yaw: 0
+  - _time: 64428
+    _x: 0
+    _y: 0
+    _z: 45824
+    _yaw: 0
+  - _time: 65520
+    _x: 0
+    _y: 0
+    _z: 46601
+    _yaw: 0
+  - _time: 66612
+    _x: 0
+    _y: 0
+    _z: 47377
+    _yaw: 0
+  - _time: 67704
+    _x: 0
+    _y: 0
+    _z: 48154
+    _yaw: 0
+  - _time: 68796
+    _x: 0
+    _y: 0
+    _z: 48931
+    _yaw: 0
+  - _time: 69888
+    _x: 0
+    _y: 0
+    _z: 49707
+    _yaw: 0
+  - _time: 70980
+    _x: 0
+    _y: 0
+    _z: 50484
+    _yaw: 0
+  - _time: 72072
+    _x: 0
+    _y: 0
+    _z: 51261
+    _yaw: 0
+  - _time: 73164
+    _x: 0
+    _y: 0
+    _z: 52037
+    _yaw: 0
+  - _time: 74256
+    _x: 0
+    _y: 0
+    _z: 52814
+    _yaw: 0
+  - _time: 75348
+    _x: 0
+    _y: 0
+    _z: 53591
+    _yaw: 0
+  - _time: 76440
+    _x: 0
+    _y: 0
+    _z: 54368
+    _yaw: 0
+  - _time: 77532
+    _x: 0
+    _y: 0
+    _z: 55144
+    _yaw: 0
+  - _time: 78624
+    _x: 0
+    _y: 0
+    _z: 55921
+    _yaw: 0
+  - _time: 79716
+    _x: 0
+    _y: 0
+    _z: 56698
+    _yaw: 0
+  - _time: 80808
+    _x: 0
+    _y: 0
+    _z: 57474
+    _yaw: 0
+  - _time: 81900
+    _x: 0
+    _y: 0
+    _z: 58251
+    _yaw: 0
+  - _time: 82992
+    _x: 0
+    _y: 0
+    _z: 59028
+    _yaw: 0
+  - _time: 84084
+    _x: 0
+    _y: 0
+    _z: 59804
+    _yaw: 0
+  - _time: 85176
+    _x: 0
+    _y: 0
+    _z: 60581
+    _yaw: 0
+  - _time: 86268
+    _x: 0
+    _y: 0
+    _z: 61358
+    _yaw: 0
+  - _time: 87360
+    _x: 0
+    _y: 0
+    _z: 62134
+    _yaw: 0
+  - _time: 88452
+    _x: 0
+    _y: 0
+    _z: 62911
+    _yaw: 0
+  - _time: 89544
+    _x: 0
+    _y: 0
+    _z: 62513
+    _yaw: 0
+  - _time: 90636
+    _x: 0
+    _y: 0
+    _z: 62115
+    _yaw: 0
+  - _time: 91728
+    _x: 0
+    _y: 0
+    _z: 61717
+    _yaw: 0
+  - _time: 92820
+    _x: 0
+    _y: 0
+    _z: 61319
+    _yaw: 0
+  - _time: 93912
+    _x: 0
+    _y: 0
+    _z: 60921
+    _yaw: 0
+  - _time: 95004
+    _x: 0
+    _y: 0
+    _z: 60523
+    _yaw: 0
+  - _time: 96096
+    _x: 0
+    _y: 0
+    _z: 60125
+    _yaw: 0
+  - _time: 97188
+    _x: 0
+    _y: 0
+    _z: 59727
+    _yaw: 0
+  - _time: 98280
+    _x: 0
+    _y: 0
+    _z: 59329
+    _yaw: 0
+  - _time: 99372
+    _x: 0
+    _y: 0
+    _z: 58931
+    _yaw: 0
+  - _time: 100464
+    _x: 0
+    _y: 0
+    _z: 58533
+    _yaw: 0
+  - _time: 101556
+    _x: 0
+    _y: 0
+    _z: 58135
+    _yaw: 0
+  - _time: 102648
+    _x: 0
+    _y: 0
+    _z: 57737
+    _yaw: 0
+  - _time: 103740
+    _x: 0
+    _y: 0
+    _z: 57339
+    _yaw: 0
+  - _time: 104832
+    _x: 0
+    _y: 0
+    _z: 56941
+    _yaw: 0
+  - _time: 105924
+    _x: 0
+    _y: 0
+    _z: 56543
+    _yaw: 0
+  - _time: 107016
+    _x: 0
+    _y: 0
+    _z: 56145
+    _yaw: 0
+  - _time: 108108
+    _x: 0
+    _y: 0
+    _z: 55747
+    _yaw: 0
+  - _time: 109200
+    _x: 0
+    _y: 0
+    _z: 55349
+    _yaw: 0
+  - _time: 110292
+    _x: 0
+    _y: 0
+    _z: 54951
+    _yaw: 0
+  - _time: 111384
+    _x: 0
+    _y: 0
+    _z: 54553
+    _yaw: 0
+  - _time: 112476
+    _x: 0
+    _y: 0
+    _z: 54155
+    _yaw: 0
+  - _time: 113568
+    _x: 0
+    _y: 0
+    _z: 53757
+    _yaw: 0
+  - _time: 114660
+    _x: 0
+    _y: 0
+    _z: 53359
+    _yaw: 0
+  - _time: 115752
+    _x: 0
+    _y: 0
+    _z: 52961
+    _yaw: 0
+  - _time: 116844
+    _x: 0
+    _y: 0
+    _z: 52563
+    _yaw: 0
+  - _time: 117936
+    _x: 0
+    _y: 0
+    _z: 52165
+    _yaw: 0
+  - _time: 119028
+    _x: 0
+    _y: 0
+    _z: 51767
+    _yaw: 0
+  - _time: 120120
+    _x: 0
+    _y: 0
+    _z: 51369
+    _yaw: 0
+  - _time: 121212
+    _x: 0
+    _y: 0
+    _z: 50971
+    _yaw: 0
+  - _time: 122304
+    _x: 0
+    _y: 0
+    _z: 50573
+    _yaw: 0
+  - _time: 123396
+    _x: 0
+    _y: 0
+    _z: 50175
+    _yaw: 0
+  - _time: 124488
+    _x: 0
+    _y: 0
+    _z: 49777
+    _yaw: 0
+  - _time: 125580
+    _x: 0
+    _y: 0
+    _z: 49379
+    _yaw: 0
+  - _time: 126672
+    _x: 0
+    _y: 0
+    _z: 48981
+    _yaw: 0
+  - _time: 127764
+    _x: 0
+    _y: 0
+    _z: 48583
+    _yaw: 0
+  - _time: 128856
+    _x: 0
+    _y: 0
+    _z: 48185
+    _yaw: 0
+  - _time: 129948
+    _x: 0
+    _y: 0
+    _z: 47787
+    _yaw: 0
+  - _time: 131040
+    _x: 0
+    _y: 0
+    _z: 47389
+    _yaw: 0
+  - _time: 132132
+    _x: 0
+    _y: 0
+    _z: 46991
+    _yaw: 0
+  - _time: 133224
+    _x: 0
+    _y: 0
+    _z: 46592
+    _yaw: 0
+  - _time: 134316
+    _x: 0
+    _y: 0
+    _z: 46194
+    _yaw: 0
+  - _time: 135408
+    _x: 0
+    _y: 0
+    _z: 45796
+    _yaw: 0
+  - _time: 136500
+    _x: 0
+    _y: 0
+    _z: 45398
+    _yaw: 0
+  - _time: 137592
+    _x: 0
+    _y: 0
+    _z: 45000
+    _yaw: 0
+  - _time: 138684
+    _x: 0
+    _y: 0
+    _z: 44602
+    _yaw: 0
+  - _time: 139776
+    _x: 0
+    _y: 0
+    _z: 44204
+    _yaw: 0
+  - _time: 140868
+    _x: 0
+    _y: 0
+    _z: 43806
+    _yaw: 0
+  - _time: 141960
+    _x: 0
+    _y: 0
+    _z: 43408
+    _yaw: 0
+  - _time: 143052
+    _x: 0
+    _y: 0
+    _z: 43010
+    _yaw: 0
+  - _time: 144144
+    _x: 0
+    _y: 0
+    _z: 42612
+    _yaw: 0
+  - _time: 145236
+    _x: 0
+    _y: 0
+    _z: 42214
+    _yaw: 0
+  - _time: 146328
+    _x: 0
+    _y: 0
+    _z: 41816
+    _yaw: 0
+  - _time: 147420
+    _x: 0
+    _y: 0
+    _z: 41418
+    _yaw: 0
+  - _time: 148512
+    _x: 0
+    _y: 0
+    _z: 41020
+    _yaw: 0
+  - _time: 149604
+    _x: 0
+    _y: 0
+    _z: 40622
+    _yaw: 0
+  - _time: 150696
+    _x: 0
+    _y: 0
+    _z: 40224
+    _yaw: 0
+  - _time: 151788
+    _x: 0
+    _y: 0
+    _z: 39826
+    _yaw: 0
+  - _time: 152880
+    _x: 0
+    _y: 0
+    _z: 39428
+    _yaw: 0
+  - _time: 153972
+    _x: 0
+    _y: 0
+    _z: 39030
+    _yaw: 0
+  - _time: 155064
+    _x: 0
+    _y: 0
+    _z: 38632
+    _yaw: 0
+  - _time: 156156
+    _x: 0
+    _y: 0
+    _z: 38234
+    _yaw: 0
+  - _time: 157248
+    _x: 0
+    _y: 0
+    _z: 37836
+    _yaw: 0
+  - _time: 158340
+    _x: 0
+    _y: 0
+    _z: 37438
+    _yaw: 0
+  - _time: 159432
+    _x: 0
+    _y: 0
+    _z: 37040
+    _yaw: 0
+  - _time: 160524
+    _x: 0
+    _y: 0
+    _z: 36642
+    _yaw: 0
+  - _time: 161616
+    _x: 0
+    _y: 0
+    _z: 36244
+    _yaw: 0
+  - _time: 162708
+    _x: 0
+    _y: 0
+    _z: 35846
+    _yaw: 0
+  - _time: 163800
+    _x: 0
+    _y: 0
+    _z: 35448
+    _yaw: 0
+  - _time: 164892
+    _x: 0
+    _y: 0
+    _z: 35050
+    _yaw: 0
+  - _time: 165984
+    _x: 0
+    _y: 0
+    _z: 34652
+    _yaw: 0
+  - _time: 167076
+    _x: 0
+    _y: 0
+    _z: 34254
+    _yaw: 0
+  - _time: 168168
+    _x: 0
+    _y: 0
+    _z: 33856
+    _yaw: 0
+  - _time: 169260
+    _x: 0
+    _y: 0
+    _z: 33458
+    _yaw: 0
+  - _time: 170352
+    _x: 0
+    _y: 0
+    _z: 33060
+    _yaw: 0
+  - _time: 171444
+    _x: 0
+    _y: 0
+    _z: 32662
+    _yaw: 0
+  - _time: 172536
+    _x: 0
+    _y: 0
+    _z: 32264
+    _yaw: 0
+  - _time: 173628
+    _x: 0
+    _y: 0
+    _z: 31866
+    _yaw: 0
+  - _time: 174720
+    _x: 0
+    _y: 0
+    _z: 31468
+    _yaw: 0
+  - _time: 175812
+    _x: 0
+    _y: 0
+    _z: 31070
+    _yaw: 0
+  - _time: 176904
+    _x: 0
+    _y: 0
+    _z: 30672
+    _yaw: 0
+  _overrideStrike: 0
+  _strike:
+    _moveCompoundingMod: 0
+    _poiseDamageOffset: 0
+    _kickbackMulti: 1
+    _parryable: 0
+    _breaksBlock: 0
+    _knockDown: 0
+    _knockUpSpeed: 0
+  _tracks:
+  - _subDamageId: 0
+    _usePresetWindow: 0
+    _start: 0.19999695
+    _end: 0.31666565
+    _useAlternateStrikeData: 0
+    _alternateStrikeData:
+      _moveCompoundingMod: 0
+      _poiseDamageOffset: 0
+      _kickbackMulti: 0
+      _parryable: 0
+      _breaksBlock: 0
+      _knockDown: 0
+      _knockUpSpeed: 0
+    _poseKeys:
+    - _time: 0.19999695
+      _position: {x: -0.37091193, y: 1.0145919, z: 0.5109018}
+      _rotation: {x: 0.11360539, y: 0.10718644, z: 0.6778367, w: 0.7184305}
+    - _time: 0.2
+      _position: {x: -0.37091208, y: 1.0145922, z: 0.5109019}
+      _rotation: {x: 0.11360552, y: 0.10718641, z: 0.6778365, w: 0.71843064}
+    - _time: 0.20833333
+      _position: {x: -0.35521853, y: 1.0156316, z: 0.5186229}
+      _rotation: {x: 0.14213902, y: 0.13246669, z: 0.67154294, w: 0.715038}
+    - _time: 0.21666667
+      _position: {x: -0.3201767, y: 1.0177119, z: 0.5340503}
+      _rotation: {x: 0.20422955, y: 0.18760183, z: 0.65379196, w: 0.7040256}
+    - _time: 0.225
+      _position: {x: -0.28454942, y: 1.0195056, z: 0.54730266}
+      _rotation: {x: 0.26468688, y: 0.24150065, z: 0.6308726, w: 0.6881992}
+    - _time: 0.23333333
+      _position: {x: -0.26820436, y: 1.0202258, z: 0.5525994}
+      _rotation: {x: 0.29140654, y: 0.26540753, z: 0.61884403, w: 0.6794655}
+    - _time: 0.24166666
+      _position: {x: -0.19838044, y: 1.0193505, z: 0.56913304}
+      _rotation: {x: 0.43075028, y: 0.2062112, z: 0.49938157, w: 0.72287565}
+    - _time: 0.25
+      _position: {x: -0.06855733, y: 1.0214193, z: 0.5822641}
+      _rotation: {x: 0.63287145, y: 0.06775116, z: 0.1789501, w: 0.75024015}
+    - _time: 0.25833333
+      _position: {x: -0.00000016636376, y: 1.0244116, z: 0.5800004}
+      _rotation: {x: 0.68158627, y: -0.000000076904115, z: -0.000000006337617, w: 0.7317378}
+    - _time: 0.26666668
+      _position: {x: 0.10308415, y: 1.0257986, z: 0.57644355}
+      _rotation: {x: 0.47971898, y: -0.36481833, z: -0.4830412, w: 0.635176}
+    - _time: 0.275
+      _position: {x: 0.1426346, y: 1.0260049, z: 0.57418144}
+      _rotation: {x: 0.43790442, y: -0.33215317, z: -0.5190761, w: 0.65457934}
+    - _time: 0.28333333
+      _position: {x: 0.22907782, y: 1.0273088, z: 0.5613377}
+      _rotation: {x: 0.33465147, y: -0.25826356, z: -0.58811826, w: 0.6895109}
+    - _time: 0.29166666
+      _position: {x: 0.3134042, y: 1.0297866, z: 0.5378602}
+      _rotation: {x: 0.21985382, y: -0.18402095, z: -0.6399165, w: 0.7129568}
+    - _time: 0.3
+      _position: {x: 0.35060182, y: 1.031303, z: 0.52379924}
+      _rotation: {x: 0.1653995, y: -0.15098517, z: -0.6570677, w: 0.7197976}
+    - _time: 0.30833334
+      _position: {x: 0.3608153, y: 1.032689, z: 0.51745456}
+      _rotation: {x: 0.14030315, y: -0.12812869, z: -0.6619858, w: 0.7250331}
+    - _time: 0.31666565
+      _position: {x: 0.37091213, y: 1.0340266, z: 0.5109018}
+      _rotation: {x: 0.115073584, y: -0.10508883, z: -0.6661061, w: 0.7293951}

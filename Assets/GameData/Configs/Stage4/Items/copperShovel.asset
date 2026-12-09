@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3dd045a34335f440b7f4def0133c7fb, type: 3}
+  m_Name: copperShovel
+  m_EditorClassIdentifier: 
+  _id: 16
+  _kind: 1
+  _weight: 0
+  _maxItemsInStack: 99
+  _handType: 0
+  _weaponClass: 0
+  _weaponType: 0
+  _quiverType: 0
+  _weapon: {fileID: 0}
+  _shield: {fileID: 0}
+  _holdProfile: {fileID: 0}
+  _glow: 0
+  _collectionTool: 4
+  _view: {fileID: 6617531402423768202, guid: 9664cb9f6a0b60443b5e3aad32901367, type: 3}
+  _icon: {fileID: 21300000, guid: 2fc953b1ed1c8654d80be3d88ab06edc, type: 3}
+  _use:
+    _duration: 0
+    _anchor: 0
+    _movementMultiplier: 0
+    _recoveryMultiplier: 0
+    _directHeal: 0
+    _allowMovement: 0
+    _modifier: {fileID: 0}
+    _projectile: 0
+  _bow:
+    _windup: 0
+    _resolve: 0
+    _chargedResolve: 0
+    _release: 0
+    _chargedRelease: 0
+    _quickDuration: 0
+    _quickRelease: 0
+    _followDuration: 0
+    _followRelease: 0
+    _targetSmoothTime: 0
+    _smoothTime: 0
+    _maxYawSpeed: 0
+    _chargeSpeed: 0
+    _projectile: 0
+  _modifiers: []
+  _conversion: 0

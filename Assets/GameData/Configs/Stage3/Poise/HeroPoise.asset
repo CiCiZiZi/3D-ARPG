@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf47683597ad9c449da69a3530bc17c, type: 3}
+  m_Name: HeroPoise
+  m_EditorClassIdentifier: 
+  _poiseDefense: 0
+  _maxInterruption: 100
+  _maxStagger: 100
+  _interruptionFreeze: 2
+  _staggerFreeze: 6
+  _decayPerSecond: 30
+  _interruptionDamageCurve:
+  - {x: 0, y: 0}
+  - {x: 0.5, y: 25}
+  - {x: 1, y: 100}
+  - {x: 2, y: 125}
+  - {x: 3, y: 150}
+  - {x: 4, y: 175}
+  - {x: 5, y: 200}
+  _staggerDamageCurve:
+  - {x: 0, y: 0}
+  - {x: 1, y: 10}
+  - {x: 2, y: 25}
+  - {x: 3, y: 50}
+  - {x: 4, y: 80}
+  - {x: 5, y: 120}
+  _interruptionResistanceCurve:
+  - {x: 0, y: 0}
+  - {x: 5, y: 0.9}
+  _staggerResistanceCurve:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0.1}
+  - {x: 2, y: 0.2}
+  - {x: 3, y: 0.35}
+  - {x: 4, y: 0.5}
+  - {x: 5, y: 0.7}
+  _lightDuration: 0.64003
+  _mediumDuration: 1.354156
+  _heavyDuration: 2.399994
+  _massiveDuration: 2.399994
+  _staggerDuration: 2.399994
+  _knockdownDuration: 1.766663
+  _getUpDuration: 0.5

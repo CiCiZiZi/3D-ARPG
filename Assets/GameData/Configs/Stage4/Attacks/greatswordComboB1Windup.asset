@@ -1,0 +1,573 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ca31ad1d777c9a40ad48520c149a6e2, type: 3}
+  m_Name: greatswordComboB1Windup
+  m_EditorClassIdentifier: 
+  _move: 26
+  _useCustomTimeline: 1
+  _customTimeline:
+    _duration: 109226
+    _stateEnd: 109226
+    _window11: 25122
+    _window12: 57890
+    _first: -1
+    _last: -1
+    _optimalDistance: 16384
+    _peak: 0
+    _endDistance: 0
+    _comboEnd: 0
+    _strike:
+      _moveCompoundingMod: 0
+      _poiseDamageOffset: 0
+      _kickbackMulti: 1
+      _parryable: 0
+      _breaksBlock: 0
+      _knockDown: 0
+      _knockUpSpeed: 0
+  _clip: {fileID: 7400000, guid: 8788c25a9a20e864887115719f3a91a3, type: 2}
+  _normal: {fileID: 11400000, guid: b1e99b428d1c8364f8b385fae84f8d71, type: 2}
+  _charge: {fileID: 11400000, guid: 18ddafa4f3112ba41896fcae2576b5ca, type: 2}
+  _recoveryTimeOffset: 0
+  _powerArmour: 0
+  _logicalActiveStart: 0
+  _logicalRecoveryStart: 0
+  _chargedDelivery: 0
+  _exactTimeline: {x: 0, y: 0, z: 0}
+  _authoredWindows:
+  - _id: 12
+    _mask: -1
+    _start: 0.8833313
+    _end: 1.6666565
+  - _id: 11
+    _mask: -1
+    _start: 0.3833313
+    _end: 1.6666565
+  - _id: 10
+    _mask: -1
+    _start: 0
+    _end: 1.6666565
+  _logicRoot:
+  - _time: 0
+    _x: 0
+    _y: 0
+    _z: 0
+    _yaw: 0
+  - _time: 1092
+    _x: 0
+    _y: 0
+    _z: 1706
+    _yaw: 0
+  - _time: 2184
+    _x: 0
+    _y: 0
+    _z: 3412
+    _yaw: 0
+  - _time: 3276
+    _x: 0
+    _y: 0
+    _z: 5119
+    _yaw: 0
+  - _time: 4368
+    _x: 0
+    _y: 0
+    _z: 6825
+    _yaw: 0
+  - _time: 5460
+    _x: 0
+    _y: 0
+    _z: 8531
+    _yaw: 0
+  - _time: 6552
+    _x: 0
+    _y: 0
+    _z: 10237
+    _yaw: 0
+  - _time: 7644
+    _x: 0
+    _y: 0
+    _z: 11943
+    _yaw: 0
+  - _time: 8736
+    _x: 0
+    _y: 0
+    _z: 13650
+    _yaw: 0
+  - _time: 9828
+    _x: 0
+    _y: 0
+    _z: 15356
+    _yaw: 0
+  - _time: 10920
+    _x: 0
+    _y: 0
+    _z: 17062
+    _yaw: 0
+  - _time: 12012
+    _x: 0
+    _y: 0
+    _z: 18768
+    _yaw: 0
+  - _time: 13104
+    _x: 0
+    _y: 0
+    _z: 20474
+    _yaw: 0
+  - _time: 14196
+    _x: 0
+    _y: 0
+    _z: 22181
+    _yaw: 0
+  - _time: 15288
+    _x: 0
+    _y: 0
+    _z: 23887
+    _yaw: 0
+  - _time: 16380
+    _x: 0
+    _y: 0
+    _z: 25593
+    _yaw: 0
+  - _time: 17472
+    _x: 0
+    _y: 0
+    _z: 27299
+    _yaw: 0
+  - _time: 18564
+    _x: 0
+    _y: 0
+    _z: 29005
+    _yaw: 0
+  - _time: 19656
+    _x: 0
+    _y: 0
+    _z: 30712
+    _yaw: 0
+  - _time: 20748
+    _x: 0
+    _y: 0
+    _z: 32418
+    _yaw: 0
+  - _time: 21840
+    _x: 0
+    _y: 0
+    _z: 34124
+    _yaw: 0
+  - _time: 22932
+    _x: 0
+    _y: 0
+    _z: 35830
+    _yaw: 0
+  - _time: 24024
+    _x: 0
+    _y: 0
+    _z: 37536
+    _yaw: 0
+  - _time: 25116
+    _x: 0
+    _y: 0
+    _z: 39243
+    _yaw: 0
+  - _time: 26208
+    _x: 0
+    _y: 0
+    _z: 40949
+    _yaw: 0
+  - _time: 27300
+    _x: 0
+    _y: 0
+    _z: 42655
+    _yaw: 0
+  - _time: 28392
+    _x: 0
+    _y: 0
+    _z: 44361
+    _yaw: 0
+  - _time: 29484
+    _x: 0
+    _y: 0
+    _z: 46067
+    _yaw: 0
+  - _time: 30576
+    _x: 0
+    _y: 0
+    _z: 47774
+    _yaw: 0
+  - _time: 31668
+    _x: 0
+    _y: 0
+    _z: 49480
+    _yaw: 0
+  - _time: 32760
+    _x: 0
+    _y: 0
+    _z: 51186
+    _yaw: 0
+  - _time: 33852
+    _x: 0
+    _y: 0
+    _z: 52892
+    _yaw: 0
+  - _time: 34944
+    _x: 0
+    _y: 0
+    _z: 54598
+    _yaw: 0
+  - _time: 36036
+    _x: 0
+    _y: 0
+    _z: 56305
+    _yaw: 0
+  - _time: 37128
+    _x: 0
+    _y: 0
+    _z: 58011
+    _yaw: 0
+  - _time: 38220
+    _x: 0
+    _y: 0
+    _z: 59717
+    _yaw: 0
+  - _time: 39312
+    _x: 0
+    _y: 0
+    _z: 61423
+    _yaw: 0
+  - _time: 40404
+    _x: 0
+    _y: 0
+    _z: 63129
+    _yaw: 0
+  - _time: 41496
+    _x: 0
+    _y: 0
+    _z: 64836
+    _yaw: 0
+  - _time: 42588
+    _x: 0
+    _y: 0
+    _z: 66542
+    _yaw: 0
+  - _time: 43680
+    _x: 0
+    _y: 0
+    _z: 68248
+    _yaw: 0
+  - _time: 44772
+    _x: 0
+    _y: 0
+    _z: 69954
+    _yaw: 0
+  - _time: 45864
+    _x: 0
+    _y: 0
+    _z: 71660
+    _yaw: 0
+  - _time: 46956
+    _x: 0
+    _y: 0
+    _z: 73367
+    _yaw: 0
+  - _time: 48048
+    _x: 0
+    _y: 0
+    _z: 75073
+    _yaw: 0
+  - _time: 49140
+    _x: 0
+    _y: 0
+    _z: 76779
+    _yaw: 0
+  - _time: 50232
+    _x: 0
+    _y: 0
+    _z: 78485
+    _yaw: 0
+  - _time: 51324
+    _x: 0
+    _y: 0
+    _z: 80191
+    _yaw: 0
+  - _time: 52416
+    _x: 0
+    _y: 0
+    _z: 81898
+    _yaw: 0
+  - _time: 53508
+    _x: 0
+    _y: 0
+    _z: 83604
+    _yaw: 0
+  - _time: 54600
+    _x: 0
+    _y: 0
+    _z: 85310
+    _yaw: 0
+  - _time: 55692
+    _x: 0
+    _y: 0
+    _z: 85606
+    _yaw: 0
+  - _time: 56784
+    _x: 0
+    _y: 0
+    _z: 85902
+    _yaw: 0
+  - _time: 57876
+    _x: 0
+    _y: 0
+    _z: 86198
+    _yaw: 0
+  - _time: 58968
+    _x: 0
+    _y: 0
+    _z: 86494
+    _yaw: 0
+  - _time: 60060
+    _x: 0
+    _y: 0
+    _z: 86790
+    _yaw: 0
+  - _time: 61152
+    _x: 0
+    _y: 0
+    _z: 87086
+    _yaw: 0
+  - _time: 62244
+    _x: 0
+    _y: 0
+    _z: 87381
+    _yaw: 0
+  - _time: 63336
+    _x: 0
+    _y: 0
+    _z: 87677
+    _yaw: 0
+  - _time: 64428
+    _x: 0
+    _y: 0
+    _z: 87973
+    _yaw: 0
+  - _time: 65520
+    _x: 0
+    _y: 0
+    _z: 88269
+    _yaw: 0
+  - _time: 66612
+    _x: 0
+    _y: 0
+    _z: 88565
+    _yaw: 0
+  - _time: 67704
+    _x: 0
+    _y: 0
+    _z: 88861
+    _yaw: 0
+  - _time: 68796
+    _x: 0
+    _y: 0
+    _z: 89157
+    _yaw: 0
+  - _time: 69888
+    _x: 0
+    _y: 0
+    _z: 89453
+    _yaw: 0
+  - _time: 70980
+    _x: 0
+    _y: 0
+    _z: 89749
+    _yaw: 0
+  - _time: 72072
+    _x: 0
+    _y: 0
+    _z: 90045
+    _yaw: 0
+  - _time: 73164
+    _x: 0
+    _y: 0
+    _z: 90341
+    _yaw: 0
+  - _time: 74256
+    _x: 0
+    _y: 0
+    _z: 90637
+    _yaw: 0
+  - _time: 75348
+    _x: 0
+    _y: 0
+    _z: 90932
+    _yaw: 0
+  - _time: 76440
+    _x: 0
+    _y: 0
+    _z: 91228
+    _yaw: 0
+  - _time: 77532
+    _x: 0
+    _y: 0
+    _z: 91524
+    _yaw: 0
+  - _time: 78624
+    _x: 0
+    _y: 0
+    _z: 91820
+    _yaw: 0
+  - _time: 79716
+    _x: 0
+    _y: 0
+    _z: 92116
+    _yaw: 0
+  - _time: 80808
+    _x: 0
+    _y: 0
+    _z: 92412
+    _yaw: 0
+  - _time: 81900
+    _x: 0
+    _y: 0
+    _z: 92708
+    _yaw: 0
+  - _time: 82992
+    _x: 0
+    _y: 0
+    _z: 93004
+    _yaw: 0
+  - _time: 84084
+    _x: 0
+    _y: 0
+    _z: 93300
+    _yaw: 0
+  - _time: 85176
+    _x: 0
+    _y: 0
+    _z: 93596
+    _yaw: 0
+  - _time: 86268
+    _x: 0
+    _y: 0
+    _z: 93892
+    _yaw: 0
+  - _time: 87360
+    _x: 0
+    _y: 0
+    _z: 94188
+    _yaw: 0
+  - _time: 88452
+    _x: 0
+    _y: 0
+    _z: 94484
+    _yaw: 0
+  - _time: 89544
+    _x: 0
+    _y: 0
+    _z: 94779
+    _yaw: 0
+  - _time: 90636
+    _x: 0
+    _y: 0
+    _z: 95075
+    _yaw: 0
+  - _time: 91728
+    _x: 0
+    _y: 0
+    _z: 95371
+    _yaw: 0
+  - _time: 92820
+    _x: 0
+    _y: 0
+    _z: 95667
+    _yaw: 0
+  - _time: 93912
+    _x: 0
+    _y: 0
+    _z: 95963
+    _yaw: 0
+  - _time: 95004
+    _x: 0
+    _y: 0
+    _z: 96259
+    _yaw: 0
+  - _time: 96096
+    _x: 0
+    _y: 0
+    _z: 96555
+    _yaw: 0
+  - _time: 97188
+    _x: 0
+    _y: 0
+    _z: 96851
+    _yaw: 0
+  - _time: 98280
+    _x: 0
+    _y: 0
+    _z: 97147
+    _yaw: 0
+  - _time: 99372
+    _x: 0
+    _y: 0
+    _z: 97443
+    _yaw: 0
+  - _time: 100464
+    _x: 0
+    _y: 0
+    _z: 97739
+    _yaw: 0
+  - _time: 101556
+    _x: 0
+    _y: 0
+    _z: 98035
+    _yaw: 0
+  - _time: 102648
+    _x: 0
+    _y: 0
+    _z: 98330
+    _yaw: 0
+  - _time: 103740
+    _x: 0
+    _y: 0
+    _z: 98626
+    _yaw: 0
+  - _time: 104832
+    _x: 0
+    _y: 0
+    _z: 98922
+    _yaw: 0
+  - _time: 105924
+    _x: 0
+    _y: 0
+    _z: 99218
+    _yaw: 0
+  - _time: 107016
+    _x: 0
+    _y: 0
+    _z: 99514
+    _yaw: 0
+  - _time: 108108
+    _x: 0
+    _y: 0
+    _z: 99810
+    _yaw: 0
+  - _time: 109200
+    _x: 0
+    _y: 0
+    _z: 100106
+    _yaw: 0
+  _overrideStrike: 0
+  _strike:
+    _moveCompoundingMod: 0
+    _poiseDamageOffset: 0
+    _kickbackMulti: 1
+    _parryable: 0
+    _breaksBlock: 0
+    _knockDown: 0
+    _knockUpSpeed: 0
+  _tracks: []

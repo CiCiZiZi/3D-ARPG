@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd2b6cf04aa4ff84ca58c838883b3a20, type: 3}
+  m_Name: DodgeConfig
+  m_EditorClassIdentifier: 
+  _buttonReleaseWindow: 0.25
+  _enableQuickStepDoubleTapToRoll: 1
+  _buttonDoubleTapWindow: 0.35
+  _doubleTapAngleThreshold: 80
+  _useLastValidMoveInputWindowForQuickstep: 0.2
+  _quickStepDirections: 8
+  _minDistanceToTargetForFrontStep: 3
+  _definitions:
+  - _duration: 0.658
+    _rootMotionMultiplier: 0.55
+    _rootMotionBlendDuration: 0.75
+    _initialSpeed: 8
+    _directionControl: 250
+    _endFacingSpeed: 720
+    _startupCost: 8
+    _recoveryFreeze: 0.4
+    _clearQueuedActionOnEnter: 0
+    _windows:
+    - _id: 10
+      _mask: -1
+      _start: 0.2
+      _end: 0.658
+    - _id: 4
+      _mask: 32
+      _start: 0.483
+      _end: 0.658
+    - _id: 4
+      _mask: 989
+      _start: 0.467
+      _end: 0.658
+    - _id: 4
+      _mask: 2
+      _start: 0.183
+      _end: 0.658
+    - _id: 7
+      _mask: -1
+      _start: 0
+      _end: 0.267
+    - _id: 31
+      _mask: -1
+      _start: 0
+      _end: 0.657
+    - _id: 2
+      _mask: -1
+      _start: 0.617
+      _end: 0.658
+    _distanceKeys:
+    - {x: 0, y: 0}
+    - {x: 0.1, y: 0.85}
+    - {x: 0.25, y: 1.9}
+    - {x: 0.42, y: 2.9}
+    - {x: 0.56, y: 3.5}
+    - {x: 0.658, y: 3.7414}
+  - _duration: 0.994
+    _rootMotionMultiplier: 1.4
+    _rootMotionBlendDuration: 0.15
+    _initialSpeed: 8
+    _directionControl: 250
+    _endFacingSpeed: 360
+    _startupCost: 12
+    _recoveryFreeze: 0.4
+    _clearQueuedActionOnEnter: 0
+    _windows:
+    - _id: 35
+      _mask: -1
+      _start: 0.017
+      _end: 0.317
+    - _id: 10
+      _mask: 2
+      _start: 0.1
+      _end: 0.994
+    - _id: 4
+      _mask: 18
+      _start: 0.417
+      _end: 0.994
+    - _id: 2
+      _mask: -1
+      _start: 0.467
+      _end: 0.994
+    - _id: 7
+      _mask: -1
+      _start: 0
+      _end: 0.367
+    _distanceKeys:
+    - {x: 0, y: 0}
+    - {x: 0.017, y: 0.02}
+    - {x: 0.15, y: 0.7}
+    - {x: 0.317, y: 2.38}
+    - {x: 0.45, y: 3.65}
+    - {x: 0.51, y: 3.92}
+    - {x: 0.561, y: 3.9721}
+    - {x: 0.994, y: 3.9721}
+  - _duration: 1.067
+    _rootMotionMultiplier: 1.4
+    _rootMotionBlendDuration: 0.15
+    _initialSpeed: 8
+    _directionControl: 250
+    _endFacingSpeed: 360
+    _startupCost: 8
+    _recoveryFreeze: 0.4
+    _clearQueuedActionOnEnter: 0
+    _windows:
+    - _id: 35
+      _mask: -1
+      _start: 0.067
+      _end: 0.333
+    - _id: 10
+      _mask: 2
+      _start: 0.233
+      _end: 1.067
+    - _id: 4
+      _mask: 18
+      _start: 0.567
+      _end: 1.067
+    - _id: 2
+      _mask: -1
+      _start: 0.6
+      _end: 1.067
+    - _id: 7
+      _mask: -1
+      _start: 0
+      _end: 0.35
+    _distanceKeys:
+    - {x: 0, y: 0}
+    - {x: 0.067, y: 0.14}
+    - {x: 0.15, y: 0.52}
+    - {x: 0.333, y: 2.2}
+    - {x: 0.5, y: 3.65}
+    - {x: 0.6, y: 3.98}
+    - {x: 0.633, y: 3.9996}
+    - {x: 1.067, y: 3.9996}
+  - _duration: 2.5
+    _rootMotionMultiplier: 0.8
+    _rootMotionBlendDuration: 0.15
+    _initialSpeed: 8
+    _directionControl: 170
+    _endFacingSpeed: 200
+    _startupCost: 8
+    _recoveryFreeze: 0.5
+    _clearQueuedActionOnEnter: 0
+    _windows:
+    - _id: 35
+      _mask: -1
+      _start: 0.15
+      _end: 0.333
+    - _id: 10
+      _mask: 2
+      _start: 0.217
+      _end: 2.5
+    - _id: 4
+      _mask: 18
+      _start: 0.883
+      _end: 2.5
+    - _id: 2
+      _mask: -1
+      _start: 0.967
+      _end: 2.5
+    - _id: 7
+      _mask: -1
+      _start: 0.017
+      _end: 0.35
+    _distanceKeys:
+    - {x: 0, y: 0}
+    - {x: 0.15, y: 0.25}
+    - {x: 0.333, y: 1.05}
+    - {x: 0.6, y: 2.05}
+    - {x: 1, y: 3.4}
+    - {x: 1.55, y: 5.05}
+    - {x: 1.72, y: 5.25}
+    - {x: 1.833, y: 5.3013}
+    - {x: 2.5, y: 5.3013}
